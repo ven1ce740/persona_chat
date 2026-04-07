@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Persona Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Persona Chat</h1>
+        <p>FastAPI + Gemini</p>
+      </div>
+
+      <section class="panel">
+        <div class="panel-title-row">
+          <h2>Persona-ууд</h2>
+          <button id="refreshBtn" class="ghost-btn">Refresh</button>
+        </div>
+        <div id="personaList" class="persona-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Шинэ Persona</h2>
+        <form id="personaForm" class="persona-form">
+          <input type="text" id="name" placeholder="Нэр" required />
+          <input type="text" id="birthdate" placeholder="Төрсөн огноо (YYYY-MM-DD)" required />
+          <input type="text" id="lived_place" placeholder="Амьдарч байсан газар" required />
+          <textarea id="details" placeholder="Дэлгэрэнгүй мэдээлэл" rows="4" required></textarea>
+
+          <select id="gender" required>
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="other">other</option>
+          </select>
+
+          <select id="language_style" required>
+            <option value="formal">formal</option>
+            <option value="casual">casual</option>
+            <option value="ancient">ancient</option>
+          </select>
+
+          <button type="submit" class="primary-btn">Үүсгэх</button>
+          <p id="personaFormError" class="status-text"></p>
+        </form>
+      </section>
+    </aside>
+
+    <main class="main">
+      <header class="chat-header">
+        <div>
+          <h2 id="selectedPersonaName">Persona сонгоно уу</h2>
+          <p id="selectedPersonaMeta">Чатлахын өмнө зүүн талаас persona сонго.</p>
+        </div>
+        <button id="deletePersonaBtn" class="danger-btn" disabled>Устгах</button>
+      </header>
+
+      <section id="chatMessages" class="chat-messages">
+        <div class="empty-state">
+          <h3>Чат эхлээгүй байна</h3>
+          <p>Persona сонгоод мессеж бичээрэй.</p>
+        </div>
+      </section>
+
+      <form id="chatForm" class="chat-input-area">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Мессежээ бичнэ үү..."
+          autocomplete="off"
+          disabled
+        />
+        <button type="submit" id="sendBtn" class="primary-btn" disabled>Илгээх</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

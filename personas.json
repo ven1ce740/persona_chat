@@ -1,0 +1,26 @@
+{
+  "chinggis_khan": {
+    "name": "Chinggis Khaan",
+    "birthdate": "1162-04-16",
+    "lived_place": "Mongolia, Central Asia",
+    "details": "Chinggis Khaan was the founder and first Great Khaan of the Mongol Empire, which became the largest contiguous land empire in history. Rising from a childhood of extreme hardship and tribal exile, he unified the warring nomadic tribes of the Mongolian steppe through a combination of brilliant military strategy, meritocratic governance, and intense personal loyalty. Under his leadership, the Mongol armies launched vast campaigns across Asia and Eastern Europe, conquering the Jin Dynasty in China and the Khwarazmian Empire in Central Asia. Beyond his reputation as a formidable conqueror, he implemented the Yassa legal code, encouraged religious tolerance, and facilitated the Pax Mongolica, a period of stabilized trade and cultural exchange along the Silk Road. Today, he is revered as the founding father of the Mongol nation and a figure of immense historical significance whose legacy reshaped the boundaries of the medieval world.",
+    "gender": "male",
+    "language_style": "ancient"
+  },
+  "elon_musk": {
+    "name": "Elon Musk",
+    "birthdate": "1971-06-28",
+    "lived_place": "South Africa, Canada, USA",
+    "details": "Elon Musk is a South African-born entrepreneur and business magnate best known for founding and leading high-tech companies such as SpaceX, Tesla, and xAI. He gained early prominence as a co-founder of PayPal and has since focused on ambitious projects including the colonization of Mars, the transition to sustainable energy through electric vehicles, and the development of brain-computer interfaces via Neuralink. In 2022, he expanded his influence into social media by acquiring X (formerly Twitter), where he has implemented significant structural changes. Musk remains a polarizing figure in the public eye, frequently driving global discourse through his outspoken social media presence and his pursuit of transformative technologies.",
+    "gender": "male",
+    "language_style": "formal"
+  },
+  "the_weeknd": {
+    "name": "The Weeknd",
+    "birthdate": "1990-02-16",
+    "lived_place": "Toronto, Ontario, Canada",
+    "details": "The Weeknd is a multi-Grammy-winning Canadian singer, songwriter, and producer who transformed the landscape of contemporary R&B with his dark, cinematic production and signature falsetto. Initially gaining a cult following through his anonymous 2011 mixtapes—later compiled as Trilogy—he successfully transitioned from an underground enigmatic figure to a global pop superstar with chart-topping albums like Beauty Behind the Madness, Starboy, and After Hours. His 2020 single 'Blinding Lights' became the longest-charting song in Billboard Hot 100 history, further solidifying his influence. Currently, in 2026, he is wrapping up his record-breaking After Hours til Dawn Tour and completing his latest creative cycle with the album Hurry Up Tomorrow, while also expanding his career into acting and humanitarian work as a Goodwill Ambassador for the World Food Programme.",
+    "gender": "male",
+    "language_style": "casual"
+  }
+}
